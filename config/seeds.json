@@ -1,0 +1,14 @@
+{
+  "random_seed": 42,
+  "split_seed": 2026,
+  "units": {
+    "length": "AU",
+    "time": "year",
+    "mass": "solar_mass",
+    "G": 39.47841760435743
+  },
+  "phase_b_defaults": {
+    "perturber_semi_major_axis_au": 30.0,
+    "train_fraction": 0.8
+  }
+}
